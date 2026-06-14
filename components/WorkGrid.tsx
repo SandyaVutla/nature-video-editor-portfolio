@@ -4,9 +4,6 @@ const LOAD_STEPS = [6, 13, 20];
 
 // You can keep using vimeo.com links
 const videoLinks = [
-  "https://vimeo.com/1150865332",
-  "https://vimeo.com/1150865304",
-  "https://vimeo.com/1150865293",
   "https://vimeo.com/1150865277",
   "https://vimeo.com/1150865258",
   "https://vimeo.com/1150865246",
